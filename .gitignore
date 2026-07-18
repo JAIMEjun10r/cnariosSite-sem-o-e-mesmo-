@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+.playwright/
+.playwright-cli/
+.auth/
+.claude/
+.codex/
+.playwright-cli/
+AGENTS.md

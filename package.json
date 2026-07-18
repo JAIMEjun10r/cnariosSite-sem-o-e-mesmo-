@@ -1,0 +1,14 @@
+{
+  "name": "cnarios-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:pagination": "playwright test tests/specs/product-listing-pagination.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "26.1.1",
+    "typescript": "5.9.3"
+  }
+}
