@@ -5,7 +5,8 @@
   "scripts": {
     "test": "playwright test",
     "test:filtering": "playwright test tests/specs/product-filtering.spec.ts",
-    "test:pagination": "playwright test tests/specs/product-listing-pagination.spec.ts"
+    "test:pagination": "playwright test tests/specs/product-listing-pagination.spec.ts",
+    "test:purchasing": "playwright test tests/specs/product-purchasing.spec.ts"
   },
   "devDependencies": {
     "@playwright/test": "1.61.1",
