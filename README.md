@@ -48,18 +48,6 @@ tests/
 - `tests/support/index.ts` registra os Page Objects no fixture `page`; as specs importam `test` desse suporte.
 - `tests/specs/` contém apenas a intenção de cada cenário e chama métodos de alto nível dos Page Objects.
 
-## Convenções para novos testes
-
-- Leia integralmente `.claude/skills/playwright-cli/SKILL.md` e inspecione a aplicação real com Playwright CLI antes de planejar ou alterar seletores, interações ou Page Objects. Não invente locators ou estados da UI.
-- Prefira seletores semânticos, começando por `getByRole`, `getByLabel`, `getByPlaceholder` e `getByText`.
-- Mantenha seletores, interações e assertions nos Page Objects. Specs não devem conter locators, assertions ou detalhes de sincronização.
-- Modele dados com interfaces e tipos explícitos; não use `any`. Mantenha dados reutilizáveis em `tests/data/` e use factories dinâmicas quando os valores precisarem ser únicos.
-- Anexe novos Page Objects ao fixture `page` em `tests/support/index.ts`.
-- Use auto-wait, assertions web-first e esperas funcionais específicas. Não use `waitForTimeout()` nem `networkidle` como solução de sincronização.
-- Garanta que cada teste seja independente, seguro para reexecução e não dependa da ordem da suíte.
-
-Consulte `AGENTS.md` para as regras completas de planejamento, implementação, autenticação, isolamento e definição de pronto.
-
 ## Status de cobertura, limitações e débitos conhecidos
 
 Esta seção registra o estado conhecido da aplicação e da automação. “Requisito” representa o caso oficial; “observado” descreve a UI ou a execução real. Uma adaptação do teste não deve ser interpretada como atendimento literal ao requisito.
